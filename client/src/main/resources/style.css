@@ -1,0 +1,117 @@
+
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-background-color: #f1f5f9;
+}
+
+.tab-pane {
+    -fx-background-color: #f1f5f9;
+}
+
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #14243b;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #233c5c;
+    -fx-background-radius: 8 8 0 0;
+    -fx-padding: 9 18;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #3b82f6;
+}
+
+.tab-pane .tab-label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.tab-pane .focus-indicator {
+    -fx-border-color: transparent;
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #dbe3ee;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-fixed-cell-size: 34;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #e2eaf5;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-padding: 10 6;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #1e293b;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #edf2f7 transparent;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f8fafc;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #2563eb;
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: white;
+}
+
+.label {
+    -fx-text-fill: #334155;
+}
+
+.text-field,
+.date-picker,
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 7;
+}
+
+.text-field:focused,
+.combo-box:focused {
+    -fx-border-color: #3b82f6;
+}
+
+.button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 9 16;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.button:pressed {
+    -fx-background-color: #1e40af;
+}
+
+.check-box {
+    -fx-text-fill: #334155;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}

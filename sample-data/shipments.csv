@@ -1,0 +1,4 @@
+clientId,description,weight,declaredValue,fragile
+1,Ноутбук Lenovo,2.5,25000,true
+1,Книги,4.0,1500,false
+1,Монітор Samsung,5.5,8000,true
